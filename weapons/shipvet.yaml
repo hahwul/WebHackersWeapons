@@ -1,0 +1,9 @@
+---
+name: shipvet
+description: Zero-dep local CLI & MCP scanner for AI code, secrets, OpenAPI, IaC, and slopsquatting
+url: https://github.com/bradley0710/shipvet
+category: tool
+type: Scanner
+platform: [linux, macos, windows]
+lang: JavaScript
+tags: [ai-security, secrets, openapi, mcp, supply-chain, sast]
