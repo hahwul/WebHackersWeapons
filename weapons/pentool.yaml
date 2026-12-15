@@ -1,0 +1,10 @@
+---
+name: Pentool
+description: Terminal-based web security toolkit with an intercepting proxy, repeater,
+  intruder, recon and a 21-check vulnerability scanner in one TUI.
+url: https://github.com/DrXOps/pentool
+category: tool
+type: Army-Knife
+platform: [linux, macos, windows]
+lang: Python
+tags: [pentest, recon, repeater, vulnerability-scanner]
