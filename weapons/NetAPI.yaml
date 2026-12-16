@@ -1,0 +1,9 @@
+---
+name: NetAPI
+description: 'Online domain data: daily per-TLD lists of all registered domains with IP, nameservers, registrar and WHOIS dates, newly registered and deleted domains, reverse IP lookup'
+url: https://netapi.com
+category: tool
+type: Recon
+platform: [linux, macos, windows]
+lang:
+tags: [dns, domain, osint, online]
