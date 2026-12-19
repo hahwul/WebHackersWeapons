@@ -1,0 +1,9 @@
+---
+name: es-chromium
+description: Online DOM XSS scanner that shows where URL, referrer and message data reaches HTML or script.
+url: https://eyalsec.com/tools/es-chromium
+category: tool
+type: Scanner
+platform: [linux, macos, windows]
+lang:
+tags: [xss, dom]
