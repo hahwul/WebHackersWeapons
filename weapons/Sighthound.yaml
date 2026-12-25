@@ -1,0 +1,9 @@
+---
+name: Sighthound
+description: Tree-sitter based static vulnerability scanner with pattern matching and taint-flow analysis for Python, JavaScript, TypeScript, Java, PHP, C#, Go and Ruby.
+url: https://github.com/Corgea/Sighthound
+category: tool
+type: Scanner
+platform: [linux, macos]
+lang: Rust
+tags: [sast, code-analysis]
