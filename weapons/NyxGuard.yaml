@@ -1,0 +1,9 @@
+---
+name: NyxGuard
+description: Live TLS and post-quantum readiness scanner that inspects domain X.509 certificates and cipher suites and exports CycloneDX 1.6 CBOM JSON
+url: https://platform.nyxsynth.com/nyxguard
+category: tool
+type: Scanner
+platform: [linux, macos, windows]
+lang:
+tags: [ssl, tls, certificates, online]
